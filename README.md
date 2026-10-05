@@ -1,6 +1,6 @@
 # Quran Audio
 
-Open-source Qari metadata, audio URL mappings, download scripts, and word-level timestamps for Quran audio resources.
+Open-source Qari metadata, audio URL mappings, and download scripts for Quran audio resources.
 
 ## What's Included
 
@@ -19,8 +19,8 @@ Metadata for 79+ reciters including:
 | Mishary Rashid Alafasy | Murattal | 128kbps | `Alafasy_128kbps` |
 | Abdul Rahman Al-Sudais | Murattal | 192kbps | `Abdurrahmaan_As-Sudais_192kbps` |
 | Abdul Basit Abdul Samad | Murattal | 192kbps | `Abdul_Basit_Murattal_192kbps` |
-| Saad Al-Ghamdi | Murattal | 128kbps | `Saad_Al_Ghamdi_128kbps` |
-| Maher Al-Muaiqly | Murattal | 128kbps | `MauroAl_Muaiqly_128kbps` |
+| Saad Al-Ghamdi | Murattal | 40kbps | `Ghamadi_40kbps` |
+| Maher Al-Muaiqly | Murattal | 128kbps | `MaherAlMuaiqly128kbps` |
 | Mahmoud Khalil Al-Husary | Murattal | 128kbps | `Husary_128kbps` |
 | Al-Husary (Muallim) | Teaching | 128kbps | `Husary_Muallim_128kbps` |
 
@@ -33,7 +33,7 @@ https://everyayah.com/data/{FOLDER}/{SSS}{AAA}.mp3
 - Example: `https://everyayah.com/data/Alafasy_128kbps/001001.mp3` = Al-Fatiha, Ayah 1
 
 ### Word-Level Audio Timestamps
-Millisecond-precision timing for each word synced to Qari audio. Enables word-by-word highlighting during playback.
+The `timestamps/` directory does not currently contain a timing dataset. The Mushaf app bundles a separately licensed, validated Alafasy timing asset for recorded playback at `mushaf-app/assets/data/alafasy_word_timings_v1.json`. That asset is specific to the `Alafasy_128kbps` audio folder; it does not apply to other reciters or live microphone recitation.
 
 ### Download Scripts
 Batch download tools for:
@@ -45,7 +45,7 @@ Batch download tools for:
 
 ```
 reciters/         # Qari metadata (JSON)
-timestamps/       # Word-level audio timing data (JSON)
+timestamps/       # Reserved for future, separately licensed timing data
 scripts/          # Download and processing scripts
 ```
 
@@ -58,6 +58,6 @@ scripts/          # Download and processing scripts
 
 ## License
 
-MIT — Free for personal and commercial use. See [LICENSE](LICENSE).
+The metadata and scripts in this repository are MIT licensed. See [LICENSE](LICENSE). The Mushaf app's imported word timing data is CC BY 4.0 and carries its own attribution and license notice. Neither license establishes distribution rights for the hosted audio files.
 
 Audio files themselves are hosted by EveryAyah.com — this repo contains metadata and tools, not the audio files.
